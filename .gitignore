@@ -1,0 +1,44 @@
+# ==========================================
+# MEVAK STOCK - Git Ignore
+# ==========================================
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+~*
+
+# Dependencias
+node_modules/
+vendor/
+
+# Archivos de configuración local
+config.local.php
+conexion.local.php
+
+# Backups de bases de datos
+database/backups/
+database/dumps/
+*.sql.gz
+
+# Cachés
+.cache/

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<h1 class="titulo">Productos</h1>
+
+<div class="filtros-productos">
+
+    <input type="text" id="buscadorProducto" placeholder="Buscar por nombre...">
+
+    <select id="filtroCategoria">
+        <option value="">Todas las categorías</option>
+    </select>
+
+    <label>Estado:</label>
+
+<select id="filtroEstado">
+    <option value="activos">Activos</option>
+    <option value="descontinuados">Descontinuados</option>
+    <option value="todos">Todos</option>
+</select>
+
+    <button id="ordenarStock">
+        Ordenar por Stock ↑
+    </button>
+
+    <label>
+        <input type="checkbox" id="filtroBajoStock">
+        Solo poco stock
+    </label>
+
+</div>
+
+
+
+<table id="tablaProductos">
+    <thead>
+        <tr>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Material</th>
+            <th>Color</th>
+            <th>Medida</th>
+            <th>Imagen</th>
+            <th>Stock</th>
+            <th>Precio Costo</th>
+            <th>Precio Venta</th>
+            <th>Acciones</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Se carga por JS -->
+    </tbody>
+</table>
+
+<div id="modalPerdida" class="modal" style="display:none;">
+    <div class="modal-contenido">
+        <h3>Registrar pérdida / rotura</h3>
+
+        <p id="productoPerdida"></p>
+
+        <label>Cantidad afectada:
+            <input type="number" id="cantidadPerdida" min="1" required>
+        </label>
+
+        <label>Motivo (opcional):
+            <input type="text" id="motivoPerdida">
+        </label>
+
+        <div class="acciones-modal">
+            <button id="confirmarPerdida">Confirmar</button>
+            <button id="cancelarPerdida">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/ver_productos.js"></script>
+<script src="js/acciones_productos.js"></script>
+</body>
+</html>

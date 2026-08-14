@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Historial de ventas - Mevak</title>
+
+    <link
+        rel="stylesheet"
+        href="styles/historial_ventas.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+<div class="historial">
+
+   <!-- =========================
+     HEADER
+========================== -->
+
+<header class="historial-header">
+
+    <div>
+
+        <h1>
+            <i class="fa-solid fa-receipt"></i>
+            Historial de ventas
+        </h1>
+
+        <p>
+            Consultá las ventas realizadas en Mevak
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     FILTROS
+========================== -->
+
+<section class="filtros">
+
+    <!-- BUSCADOR -->
+
+    <div class="campo-busqueda">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="search"
+            id="buscarVenta"
+            placeholder="Buscar venta..."
+            autocomplete="off"
+        >
+
+    </div>
+
+
+    <!-- FECHA -->
+
+    <div class="campo-fecha">
+
+        <label for="fechaDesde">
+            Fecha
+        </label>
+
+        <input
+            type="date"
+            id="fechaDesde"
+        >
+
+    </div>
+
+
+    <!-- HOY -->
+
+    <button
+        id="btnHoy"
+        class="btn-hoy"
+        type="button"
+    >
+
+        Hoy
+
+    </button>
+
+
+    <!-- FILTRAR -->
+
+    <button
+        id="btnBuscar"
+        class="btn-buscar"
+        type="button"
+    >
+
+        <i class="fa-solid fa-filter"></i>
+
+        Filtrar
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     RESUMEN
+========================== -->
+
+<section class="resumen-ventas">
+
+    <div class="resumen-card">
+
+        <span>
+            Ventas
+        </span>
+
+        <strong id="cantidadVentas">
+            0
+        </strong>
+
+    </div>
+
+
+    <div class="resumen-card">
+
+        <span>
+            Facturación
+        </span>
+
+        <strong id="facturacionTotal">
+            $0,00
+        </strong>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LISTADO
+========================== -->
+
+<main
+    id="listaVentas"
+    class="lista-ventas"
+>
+
+    <!--
+        Las ventas se generarán
+        mediante JavaScript.
+    -->
+
+</main>
+
+<div
+    id="modalVenta"
+    class="modal"
+>
+
+    <div class="modal-contenido">
+
+        <button
+            id="cerrarModalVenta"
+            class="btn-cerrar"
+            type="button"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+
+        <div id="detalleVenta">
+
+            <!--
+                El detalle se cargará
+                mediante JavaScript.
+            -->
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+
+<script src="js/historial_ventas.js"></script>
+
+</body>
+
+</html>
+</body>
+</html>

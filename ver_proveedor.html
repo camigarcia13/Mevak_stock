@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Proveedores</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <h1 class="titulo">Proveedores</h1>
+    <table id="tablaProveedores">
+        <thead>
+            <tr>
+                
+                <th>Nombre</th>
+                <th>Dirección</th>
+                <th>Teléfono</th>
+                <th>Historial de compras</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Aquí se cargarán los proveedores -->
+        </tbody>
+    </table>
+    <div id="modalEditar" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>Editar Proveedor</h2>
+
+        <input type="hidden" id="edit_id">
+
+        <label>Nombre:</label>
+        <input type="text" id="edit_nombre">
+
+        <label>Teléfono:</label>
+        <input type="text" id="edit_telefono">
+
+        <label>Dirección:</label>
+        <input type="text" id="edit_direccion">
+
+        <button id="guardarCambios">Guardar Cambios</button>
+    </div>
+</div>
+
+    <script src="js/ver_proveedor.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Compra</title>
+    <link rel="stylesheet" href="styles/style.css">
+    
+</head>
+<body>
+    
+<h2>Registrar Compra</h2>
+<form id="formCompra" method="post">
+
+    <label>Proveedor:
+        <select name="id_proveedor" required>
+            <option value="">Seleccione un proveedor</option>
+            <!-- lista de proveedores obtenida en script_compra.js -->
+        </select>
+    </label><br>
+    
+    <label>Fecha de Compra: <input type="date" id="fecha_compra" name="fecha_compra" required></label><br>
+
+    <h3>Detalles de la Compra:</h3>
+    <div id="detallesCompra">
+        <!-- lista de productos y variaciones obtenida en script_compra.js -->
+    </div>
+
+    <button type="button" id="agregarProducto">Agregar Producto</button><br>
+    <button type="button" class="nuevoProducto">Nuevo producto</button>
+    
+    <div id="resumenProductos">
+        <h3>Artículos cargados</h3>
+        <div id="cantidadProductos">0</div>
+    </div>
+
+    <div id="resumenCompra">
+
+    <h3>Total de la compra</h3>
+
+    <div id="totalCompra">$ 0.00</div>
+
+</div>
+
+<br>
+
+    <input type="submit" value="Registrar Compra">
+</form>
+
+<div id="modalProducto" class="modal">
+    <div class="modal-contenido">
+
+        <span id="cerrarModal">&times;</span>
+
+        <div id="contenidoModal"></div>
+
+    </div>
+</div>
+
+<script src="js/script_compra.js"></script>
+<script src="js/script_producto.js"></script>
+
+</body>
+</html>

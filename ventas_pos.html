@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mevak POS</title>
+
+    <link rel="stylesheet" href="styles/ventas_pos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pos">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="pos-header">
+
+            <button class="menu-btn" type="button">
+                ☰
+            </button>
+
+            <div class="buscador">
+
+                <span class="icono-busqueda">⌕</span>
+
+                <input
+                    type="search"
+                    id="buscarProducto"
+                    placeholder="Buscar producto..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+            <div class="titulo-pos">
+                <span>MEVAK</span>
+                <small>Punto de venta</small>
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             CATEGORÍAS
+        ========================== -->
+<nav class="categorias" id="categorias">
+
+    <button
+        class="categoria activa"
+        data-categoria="Todas"
+    >
+        Todas
+    </button>
+
+    <button
+        class="categoria"
+        data-categoria="boca"
+    >
+        Boca
+    </button>
+
+    <button
+        class="categoria"
+        data-categoria="dale bo"
+    >
+        Dale Bo
+    </button>
+
+    <button
+        class="categoria"
+        data-categoria="labret"
+    >
+        Labret
+    </button>
+
+</nav>
+        <!-- =========================
+             CONTENIDO PRINCIPAL
+        ========================== -->
+
+        <main class="pos-contenido">
+
+
+            <!-- =====================
+                 CATÁLOGO
+            ====================== -->
+
+            <section class="catalogo">
+
+                <div class="catalogo-header">
+
+                    <div>
+                        <h1>Productos</h1>
+                        <span>Seleccioná un producto para agregarlo a la venta</span>
+                    </div>
+
+                    <span class="contador-productos">
+                        0 productos
+                    </span>
+
+                </div>
+
+
+                <div class="productos-grid" id="productosGrid">
+    <!-- Las tarjetas se generan con JavaScript -->
+</div>
+
+            </section>
+
+
+            <!-- =====================
+                 CARRITO
+            ====================== -->
+
+            <aside class="carrito">
+
+                <div class="carrito-header">
+
+                    <div>
+                        <h2>Venta actual</h2>
+                        <span id="cantidadItems">
+                            0 productos
+                        </span>
+                    </div>
+
+                    <button
+                        class="btn-vaciar"
+                        type="button"
+                    >
+                        Vaciar
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="carrito-items"
+                    id="carritoItems"
+                >
+
+                    <div class="carrito-vacio">
+
+                        <div class="carrito-icono">
+                            🛒
+                        </div>
+
+                        <strong>
+                            No hay productos
+                        </strong>
+
+                        <span>
+                            Seleccioná un producto para comenzar la venta
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESUMEN -->
+
+                <div class="carrito-resumen">
+
+                    <div class="resumen-linea">
+                        <span>Subtotal</span>
+                        <strong id="subtotal">
+                            $0,00
+                        </strong>
+                    </div>
+
+                    <div class="resumen-total">
+                        <span>Total</span>
+                        <strong id="totalVenta">
+                            $0,00
+                        </strong>
+                    </div>
+
+                    <button
+                        class="btn-finalizar"
+                        id="btnFinalizar"
+                        type="button"
+                    >
+                        Finalizar venta
+                    </button>
+
+                </div>
+
+            </aside>
+
+        </main>
+
+    </div>
+<!-- =========================
+     MODAL VARIACIONES
+========================== -->
+
+<div class="modal-variaciones" id="modalVariaciones">
+
+    <div class="modal-variaciones-contenido">
+
+        <button
+            type="button"
+            class="modal-cerrar"
+            id="cerrarModalVariaciones"
+        >
+            ×
+        </button>
+
+        <div class="modal-producto-header">
+
+            <div
+                class="modal-producto-imagen"
+                id="modalProductoImagen"
+            >
+            </div>
+
+            <div>
+                <h2 id="modalProductoNombre">
+                    Producto
+                </h2>
+
+                <p id="modalProductoMaterial">
+                    Material
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- VARIACIONES -->
+
+        <div class="variaciones-contenedor">
+
+            <h3>
+                Seleccioná una variación
+            </h3>
+
+            <div
+                class="variaciones-grid"
+                id="variacionesGrid"
+            >
+                <!-- Se generan con JavaScript -->
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/venta_pos.js"></script>
+</body>
+
+</html>
